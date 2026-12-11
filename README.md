@@ -7,6 +7,7 @@ The project focuses on two questions: is the platform **secure**, and can its da
 > This is a learning and portfolio project. It is not linked to any real company, and all data is synthetic. The pipeline structure follows a public online learning project; the security and quality evaluation (controls, tests, findings and limitations) is my own addition.
 
 ## Architecture
+![Build plan](build-plan.png)
 
 ```
 Neon PostgreSQL (synthetic source, schema "raw")
