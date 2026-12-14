@@ -56,14 +56,13 @@ The dbt project reports: 14 models, 5 data tests, 5 snapshots, 6 sources.
 
 ## Test results
 
-Replace this table with your own numbers from your run.
 
 | Check | Result |
 |---|---|
 | `dbt test --select silver_t` | PASS=4, WARN=0, ERROR=0 |
 | `dbt test --select obt_b` | PASS=1, WARN=0, ERROR=0 |
-| Source freshness | _add result_ |
-| Row counts (silver order items / obt_b / fact_orders) | _add counts_ |
+| Source freshness | Passed Sources within the threshold |
+| Row counts (silver order items / obt_b / fact_orders) | 300513 |
 | Airflow DAG run | all 10 tasks succeeded |
 
 ## Findings and known limitations
@@ -141,7 +140,6 @@ Dockerfile
 requirements.txt
 ```
 
-Adjust this to match your folders.
 
 ## Not in this repository
 
