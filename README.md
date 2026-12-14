@@ -103,8 +103,8 @@ walmart_project:
       type: databricks
       host: <your-workspace-host>
       http_path: /sql/1.0/warehouses/<your-warehouse-id>
-      catalog: <your-catalog>
-      schema: <your-schema>
+      catalog: <catalog>
+      schema: <schema>
       threads: 1
       token: "{{ env_var('DATABRICKS_TOKEN') }}"
 ```
